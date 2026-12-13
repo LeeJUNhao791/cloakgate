@@ -86,6 +86,8 @@ PYTHONPATH=src python -m cloakgate.mcp_server
 - **`cloakgate_scan_text(content, content_type="auto")`**：返回结构化发现、规则 ID、Unicode Tag 解码证据与状态（`clean` / `blocked`）。
 - **`cloakgate_strip_text(content, content_type="auto", mark_stripped=False)`**：剥离隐藏 DOM 子树、注释和不可见 Unicode 隐写字符，返回 `sanitized_text` 与完整审计报告。
 
+面向 **Claude Code**、**Cursor**、**Codex** 的即用 stdio 配置模板，以及与 **`chrome-devtools-mcp`** / **`mcp-slim`** 串联示例，请查看 [docs/mcp-setup.zh-CN.md](docs/mcp-setup.zh-CN.md)（[English Guide](docs/mcp-setup.md)）。
+
 ---
 
 ## 规则清单与诚实边界

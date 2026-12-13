@@ -86,6 +86,8 @@ Exposed strictly read-only tools:
 - **`cloakgate_scan_text(content, content_type="auto")`**: returns structured findings, rule IDs, decoded Unicode Tag evidence, and `status` (`clean` / `blocked`).
 - **`cloakgate_strip_text(content, content_type="auto", mark_stripped=False)`**: strips hidden DOM subtrees, comments, and invisible Unicode stego codepoints, returning `sanitized_text` plus full audit metadata.
 
+For ready-to-copy stdio configuration recipes for **Claude Code**, **Cursor**, **Codex**, and chaining with **`chrome-devtools-mcp`** or **`mcp-slim`**, see [docs/mcp-setup.md](docs/mcp-setup.md) ([简体中文配置指南](docs/mcp-setup.zh-CN.md)).
+
 ---
 
 ## Rules & Honest Boundaries

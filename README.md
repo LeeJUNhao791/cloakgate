@@ -8,9 +8,11 @@ English | [简体中文](README.zh-CN.md)
 
 **Strip invisible `display:none` AI traps, hidden HTML comments, color-camouflaged text, and Unicode prompt smuggling from issues, PRs, and web pages in milliseconds before your coding agent ever reads them.**
 
+![cloakgate 15-second CLI before/after demo](docs/assets/cloakgate-demo.gif)
+
 ![cloakgate CLI before/after overview](docs/assets/cloakgate-demo.svg)
 
-*Illustrative summary of actual `examples/run_demo.py` CLI output on synthetic poisoned issue HTML (`0.36 ms` scan, `0.19 ms` rescan). Static, deterministic inspection — no LLM calls and no network access.*
+*15-second edited CLI transcript and summary of actual `examples/run_demo.py` output on synthetic poisoned issue HTML (`0.36 ms` scan, `0.19 ms` rescan). Static, deterministic inspection — no LLM calls and no network access.*
 
 ---
 

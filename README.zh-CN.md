@@ -8,9 +8,11 @@
 
 **在 Coding Agent 或 Web-MCP 读取 Issue、PR 与网页之前，毫秒级剥离不可见的 `display:none` AI 陷阱、隐蔽 HTML 注释、同色伪装文本与 Unicode 隐藏提示词注入。**
 
+![cloakgate 15 秒 CLI 净化前后演示](docs/assets/cloakgate-demo.gif)
+
 ![cloakgate CLI 净化前后效果总览](docs/assets/cloakgate-demo.svg)
 
-*图示基于 `examples/run_demo.py` 对合成投毒 Issue HTML 的真实 CLI 输出整理（扫描耗时 `0.36 ms`，净化复扫 `0.19 ms`）。纯离线静态确定性分析，不调用 LLM，不访问网络。*
+*15 秒终端剪辑演示与图示基于 `examples/run_demo.py` 对合成投毒 Issue HTML 的真实 CLI 输出整理（扫描耗时 `0.36 ms`，净化复扫 `0.19 ms`）。纯离线静态确定性分析，不调用 LLM，不访问网络。*
 
 ---
 

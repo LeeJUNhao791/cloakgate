@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cloakgate"
-version = "0.1.0rc1"
+version = "0.1.0rc2"
 description = "Deterministic offline CLI and stdio MCP sanitizer that strips display:none AI traps, hidden HTML comments, and Unicode prompt smuggling before coding agents read untrusted text."
 readme = "README.md"
 requires-python = ">=3.11"

@@ -2,6 +2,13 @@
 
 Dates are recorded in UTC.
 
+## [v0.1.0-preview.2] - 2026-12-14
+
+### Added
+
+- Embedded the 15-second terminal demo GIF (`docs/assets/cloakgate-demo.gif`) in both `README.md` and `README.zh-CN.md` alongside the overview SVG.
+- Included bilingual stdio MCP setup guides (`docs/mcp-setup.md`, `docs/mcp-setup.zh-CN.md`) for Claude Code, Cursor, Codex, and chaining with `chrome-devtools-mcp` / `mcp-slim`, plus launch copy (`docs/launch-copy.md`).
+
 ## [v0.1.0-preview.1] - 2026-12-13
 
 Initial zero-dependency source preview (Python 3.11+ standard library only).

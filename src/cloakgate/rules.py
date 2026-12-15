@@ -548,7 +548,7 @@ def analyze_and_strip(
     sanitized_bytes = sanitized.encode("utf-8")
     return {
         "schema_version": 1,
-        "tool": {"name": "cloakgate", "version": "0.1.0-preview.1"},
+        "tool": {"name": "cloakgate", "version": "0.1.0-preview.2"},
         "status": status,
         "exit_code": exit_code,
         "source": source,
